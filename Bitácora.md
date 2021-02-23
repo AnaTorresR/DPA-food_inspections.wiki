@@ -25,5 +25,6 @@
     * Creación del script `src/pipeline/ingesta_almacenamiento.py`, que contiene las funciones `get_client`, `ingesta_inicial`, `ingesta_consecutiva`, `get_s3_resource` y     `guardar_ingesta`
     * Pequeño resumen en este README.md explicando el proceso de ingestión
     * Actualización de `requirements.txt`
-    * Actualización de la gráfica *'Porcentaje de riesgo'* en el notebook llamado `eda.ipynb`      
-
+    * Actualización de la gráfica *'Porcentaje de riesgo'* en el notebook llamado `eda.ipynb`  
+    * Se crea el script `src/utils/constants.py` en el cual se encuentran los siguientes valores: `bucket_name`, dataset_domain`,   `dataset_id`
+ 
