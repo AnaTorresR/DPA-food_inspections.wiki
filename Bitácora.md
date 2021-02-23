@@ -26,5 +26,5 @@
     * Pequeño resumen en este README.md explicando el proceso de ingestión
     * Actualización de `requirements.txt`
     * Actualización de la gráfica *'Porcentaje de riesgo'* en el notebook llamado `eda.ipynb`  
-    * Se crea el script `src/utils/constants.py` en el cual se encuentran los siguientes valores: `bucket_name`, dataset_domain`,   `dataset_id`
+    * Se crea el script `src/utils/constants.py` en el cual se encuentran los siguientes valores: `bucket_name`, `dataset_domain`,   `dataset_id`
  
